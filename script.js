@@ -1,0 +1,1 @@
+function order(){alert('Ganti nomor WhatsApp di script.js');}
